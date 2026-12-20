@@ -4,7 +4,7 @@ Sitio web estático de CAPKA3D, un estudio de impresión 3D por encargo en PLA, 
 
 ## Características
 
-- Landing responsive con estética premium.
+- Landing responsive oscura, con los colores de los filamentos disponibles.
 - Catálogo de figuras, secamate y soportes para PlayStation y celular.
 - Imágenes optimizadas en formato WebP.
 - Formulario de cotización que prepara un mensaje para WhatsApp.
@@ -28,6 +28,7 @@ Para desarrollo, podés utilizar la extensión **Live Server** de VS Code para s
 .
 ├── assets/
 │   ├── webp/          # Imágenes optimizadas usadas por el sitio
+│   ├── fonts/         # Bricolage Grotesque (licencia OFL)
 │   ├── figuras/       # Fotos originales de figuras
 │   └── logo-mark.svg  # Logo del sitio
 ├── index.html         # Página principal
@@ -45,17 +46,21 @@ Para desarrollo, podés utilizar la extensión **Live Server** de VS Code para s
 - Soporte PlayStation clásico para joystick de PlayStation 4 / 5.
 - Soporte plegable para celular.
 
-Los colores, medidas, stock y precios se confirman por mensaje.
+Los precios "desde" están en `index.html`. Medidas, stock y precio final se confirman por mensaje.
+
+Colores disponibles: blanco, marrón, cian profundo y mármol.
 
 ## Configuración de WhatsApp
 
-El número de contacto se define en `script.js`:
+El formulario usa el número definido en `script.js`:
 
 ```js
 const WHATSAPP_NUMBER = "59892467494";
 ```
 
 Reemplazalo por el número que corresponda, en formato internacional y sin `+`, espacios ni guiones.
+
+El mismo número aparece también en `index.html`: en los dos enlaces a `wa.me` y en `telephone` de los datos estructurados (este último con `+`).
 
 ## Publicar en GitHub Pages
 

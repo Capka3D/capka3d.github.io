@@ -12,412 +12,249 @@
     <meta property="og:url" content="https://capka3d.github.io/" />
     <meta property="og:title" content="Impresión 3D en Montevideo por encargo | CAPKA3D" />
     <meta property="og:description" content="Piezas, prototipos, secamates y soportes impresos en PLA. Retiro en Belvedere y cotización por WhatsApp." />
-    <meta property="og:image" content="https://capka3d.github.io/assets/webp/hero-capka3d-premium-v2.webp" />
+    <meta property="og:image" content="https://capka3d.github.io/assets/og-capka3d.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://capka3d.github.io/" />
-    <link rel="preload" href="assets/webp/hero-capka3d-premium-v2.webp" as="image" />
-    <link rel="icon" href="assets/logo-mark-premium.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#1b1a1b" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "CAPKA3D",
+  "description": "Impresión 3D por encargo en PLA: secamates, soportes, figuras, repuestos y prototipos.",
+  "url": "https://capka3d.github.io/",
+  "image": "https://capka3d.github.io/assets/og-capka3d.jpg",
+  "logo": "https://capka3d.github.io/assets/logo-mark.svg",
+  "telephone": "+59892467494",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Montevideo",
+    "addressCountry": "UY"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Uruguay"
+  },
+  "paymentAccepted": "Efectivo, transferencia bancaria",
+  "sameAs": [
+    "https://www.instagram.com/capka3d/"
+  ]
+}
+    </script>
   </head>
   <body>
     <header class="site-header">
       <a class="brand" href="#inicio" aria-label="CAPKA3D, inicio">
-        <img
-          class="brand-mark"
-          src="assets/logo-mark-premium.svg"
-          alt=""
-          aria-hidden="true"
-        />
-        <span class="brand-word">CAPKA<span>3D</span></span>
+        <svg viewBox="28 26 168 128" width="40" height="30" aria-hidden="true">
+          <path d="M110 39a56 56 0 1 0 0 102" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="24" />
+          <path d="M144 45h18v33l23-33h8l-27 46 27 44h-9l-22-33v33h-18z" fill="#d9683f" />
+        </svg>
+        <span>CAPKA3D</span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-        <span class="sr-only">Abrir menú</span>
-      </button>
-      <nav class="site-nav" aria-label="Navegación principal">
-        <a href="#servicios">Servicios</a>
-        <a href="#figuras">Figuras</a>
-        <a href="#materiales">Materiales</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav class="site-nav" id="menu" aria-label="Navegación principal">
+        <a href="#figuras">Catálogo</a>
+        <a href="#materiales">Colores</a>
+        <a href="#servicios">A medida</a>
         <a href="#proceso">Proceso</a>
         <a href="#preguntas">Preguntas</a>
-        <a
-          href="https://www.instagram.com/capka3d/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram
-        </a>
+        <a href="https://www.instagram.com/capka3d/" target="_blank" rel="noopener noreferrer">Instagram</a>
       </nav>
-      <a class="header-cta" href="#cotizar">Cotizar</a>
+      <a class="button header-cta" href="#cotizar">Cotizar</a>
     </header>
 
     <main>
       <section class="hero" id="inicio">
-        <figure class="hero-media">
-          <img
-            src="assets/webp/hero-capka3d-premium-v2.webp"
-            alt="Impresora 3D profesional y pieza escultórica en un estudio de acabado premium"
-          />
-        </figure>
-        <div class="hero-shade" aria-hidden="true"></div>
+        <img
+          class="hero-media"
+          src="assets/webp/secamate-capka3d-v1.webp"
+          srcset="assets/webp/secamate-capka3d-v1-640.webp 640w, assets/webp/secamate-capka3d-v1-800.webp 800w, assets/webp/secamate-capka3d-v1.webp 1086w"
+          sizes="(max-width: 760px) 75vw, 480px"
+          alt="Mate apoyado en un secamate cian impreso en 3D"
+          width="1086"
+          height="1448"
+          fetchpriority="high"
+        />
         <div class="hero-copy">
-          <p class="eyebrow">Estudio de fabricación · Montevideo</p>
-          <h1>De lo digital<br /><em>a lo extraordinario.</em></h1>
+          <h1>Impresión 3D por encargo en Montevideo</h1>
           <p>
-            Piezas, prototipos y objetos con presencia. Imprimimos tu archivo
-            3D con detalle, criterio y una terminación que se siente real.
+            Secamates, soportes y figuras en PLA, o la pieza que traigas en tu
+            propio archivo.
           </p>
-          <div class="hero-actions" aria-label="Acciones principales">
-            <a class="button button-primary" href="#cotizar">Iniciar un proyecto</a>
-            <a class="button button-secondary" href="#figuras">Explorar piezas</a>
+          <div class="hero-actions">
+            <a class="button" href="#figuras">Ver catálogo</a>
+            <a class="button button-ghost" href="#cotizar" data-quote-product="">Cotizar mi archivo</a>
           </div>
         </div>
-        <div class="hero-meta" aria-label="Información destacada">
-          <span>01</span><p>Impresión 3D<br />por encargo</p>
-          <p>PLA · prototipos · figuras</p>
-        </div>
-        <a class="hero-scroll" href="#servicios">Descubrí CAPKA3D</a>
       </section>
 
-      <section class="section intro-section" id="servicios">
-        <div class="section-kicker">Servicios</div>
-        <div class="section-heading">
-          <h2>Impresiones útiles, claras y hechas con atención al detalle.</h2>
+      <section class="section" id="figuras">
+        <div class="catalog-head">
+          <h2>Catálogo</h2>
+          <div class="catalog-tools" role="group" aria-label="Filtrar catálogo">
+            <button class="catalog-filter is-active" type="button" data-filter="all" aria-pressed="true">Todo</button>
+            <button class="catalog-filter" type="button" data-filter="mate" aria-pressed="false">Mate</button>
+            <button class="catalog-filter" type="button" data-filter="escritorio" aria-pressed="false">Escritorio</button>
+            <button class="catalog-filter" type="button" data-filter="gaming" aria-pressed="false">Gaming</button>
+            <button class="catalog-filter" type="button" data-filter="figuras" aria-pressed="false">Figuras</button>
+          </div>
+        </div>
+        <div class="catalog">
+          <article class="product" data-category="mate">
+            <img
+              src="assets/webp/secamate-capka3d-v1-640.webp"
+              srcset="assets/webp/secamate-capka3d-v1-640.webp 640w, assets/webp/secamate-capka3d-v1-800.webp 800w, assets/webp/secamate-capka3d-v1.webp 1086w"
+              sizes="(max-width: 1000px) 50vw, 300px"
+              alt="Secamate impreso en PLA cian con un mate y su bombilla" width="1086" height="1448" loading="lazy"
+            />
+            <div class="product-info">
+              <div>
+                <h3>Secamate</h3>
+                <p>El mate y la bombilla se secan en su lugar.</p>
+              </div>
+              <p class="price">desde $390</p>
+              <a class="button" href="#cotizar" data-quote-product="Secamate" aria-label="Pedir: Secamate">Pedir</a>
+            </div>
+          </article>
+          <article class="product" data-category="escritorio">
+            <img
+              src="assets/webp/soporte-celular-plegable-capka3d-v3-640.webp"
+              srcset="assets/webp/soporte-celular-plegable-capka3d-v3-640.webp 640w, assets/webp/soporte-celular-plegable-capka3d-v3.webp 1086w"
+              sizes="(max-width: 1000px) 50vw, 300px"
+              alt="Soporte plegable para celular impreso en PLA marrón" width="1086" height="1448" loading="lazy"
+            />
+            <div class="product-info">
+              <div>
+                <h3>Soporte plegable para celular</h3>
+                <p>Panel ancho y repisa frontal.</p>
+              </div>
+              <p class="price">desde $490</p>
+              <a class="button" href="#cotizar" data-quote-product="Soporte plegable para celular" aria-label="Pedir: Soporte plegable para celular">Pedir</a>
+            </div>
+          </article>
+          <article class="product" data-category="gaming">
+            <img
+              src="assets/webp/soporte-joystick-clasico-capka3d-v2-640.webp"
+              srcset="assets/webp/soporte-joystick-clasico-capka3d-v2-640.webp 640w, assets/webp/soporte-joystick-clasico-capka3d-v2.webp 1086w"
+              sizes="(max-width: 1000px) 50vw, 300px"
+              alt="Soporte clásico para joystick impreso en PLA marrón" width="1086" height="1448" loading="lazy"
+            />
+            <div class="product-info">
+              <div>
+                <h3>Soporte clásico para joystick</h3>
+                <p>Frente liso y respaldo curvo, para PS4 y PS5.</p>
+              </div>
+              <p class="price">desde $490</p>
+              <a class="button" href="#cotizar" data-quote-product="Soporte clásico para joystick PlayStation" aria-label="Pedir: Soporte clásico para joystick PlayStation">Pedir</a>
+            </div>
+          </article>
+          <article class="product" data-category="gaming">
+            <img
+              src="assets/webp/soporte-joystick-playstation-capka3d-v2-640.webp"
+              srcset="assets/webp/soporte-joystick-playstation-capka3d-v2-640.webp 640w, assets/webp/soporte-joystick-playstation-capka3d-v2.webp 1086w"
+              sizes="(max-width: 1000px) 50vw, 300px"
+              alt="Soporte geométrico para joystick impreso en PLA marrón" width="1086" height="1448" loading="lazy"
+            />
+            <div class="product-info">
+              <div>
+                <h3>Soporte geométrico para joystick</h3>
+                <p>Textura facetada, para PS4 y PS5.</p>
+              </div>
+              <p class="price">desde $590</p>
+              <a class="button" href="#cotizar" data-quote-product="Soporte geométrico para joystick PlayStation" aria-label="Pedir: Soporte geométrico para joystick PlayStation">Pedir</a>
+            </div>
+          </article>
+          <article class="product product-small" data-category="figuras">
+            <img src="assets/webp/busto-claro-480.webp" alt="Busto decorativo impreso en PLA claro" width="480" height="480" loading="lazy" />
+            <h3>Bustos decorativos</h3>
+            <p>Para escritorio, estante o colección.</p>
+            <p class="price">desde $590</p>
+            <a class="text-link" href="#cotizar" data-quote-product="Busto decorativo" aria-label="Pedir: Busto decorativo">Pedir</a>
+          </article>
+          <article class="product product-small" data-category="figuras">
+            <img src="assets/webp/personaje-marron-480.webp" alt="Busto de personaje impreso en PLA marrón" width="480" height="480" loading="lazy" />
+            <h3>Figuras de personajes</h3>
+            <p>Según modelo y tamaño.</p>
+            <p class="price">desde $590</p>
+            <a class="text-link" href="#cotizar" data-quote-product="Figura de personaje" aria-label="Pedir: Figura de personaje">Pedir</a>
+          </article>
+          <article class="product product-small" data-category="figuras">
+            <img src="assets/webp/figura-clara-480.webp" alt="Figura chica impresa en PLA claro" width="480" height="480" loading="lazy" />
+            <h3>Piezas pequeñas</h3>
+            <p>Objetos chicos para regalar.</p>
+            <p class="price">desde $290</p>
+            <a class="text-link" href="#cotizar" data-quote-product="Figura decorativa chica" aria-label="Pedir: Figura decorativa chica">Pedir</a>
+          </article>
+          <article class="product product-small" data-category="figuras">
+            <img src="assets/webp/busto-marron-480.webp" alt="Busto impreso en PLA marrón" width="480" height="480" loading="lazy" />
+            <h3>Otros modelos</h3>
+            <p>Si lo viste en Instagram, preguntanos.</p>
+            <p class="price">a consultar</p>
+            <a class="text-link" href="#cotizar" data-quote-product="Otros modelos disponibles" aria-label="Pedir: Otros modelos disponibles">Pedir</a>
+          </article>
+        </div>
+        <p class="note">
+          Precios orientativos en pesos uruguayos. El tono puede variar según el
+          filamento. ¿Dudas con la medida? Pasanos el modelo de tu celular o el
+          diámetro de tu mate y te confirmamos si entra.
+        </p>
+      </section>
+
+      <section class="filaments" id="materiales">
+        <div class="filaments-head">
+          <h2>Cuatro colores para elegir</h2>
           <p>
-            El servicio parte de un archivo 3D final, como STL, OBJ o 3MF. Si
-            la pieza necesita ajustes de material, color, cantidad o escala, lo
-            vemos antes de imprimir.
+            Imprimimos en PLA, que va bien para decoración, prototipos y usos
+            generales. Si necesitás otro material, lo vemos antes de cotizar.
           </p>
         </div>
-        <div class="service-grid">
-          <article class="service-card">
-            <span>01</span>
-            <h3>Piezas funcionales</h3>
-            <p>Soportes, organizadores, adaptadores, carcasas y accesorios.</p>
-          </article>
-          <article class="service-card">
-            <span>02</span>
-            <h3>Repuestos a medida</h3>
-            <p>Impresión de reemplazos cuando ya contás con el modelo correcto.</p>
-          </article>
-          <article class="service-card">
-            <span>03</span>
-            <h3>Prototipos físicos</h3>
-            <p>Modelos para probar medidas, presentar ideas o validar diseños.</p>
-          </article>
+        <ul>
+          <li class="blanco">Blanco</li>
+          <li class="marron">Marrón</li>
+          <li class="cian">Cian profundo</li>
+          <li class="marmol">Mármol</li>
+        </ul>
+      </section>
+
+      <section class="section section-light" id="servicios">
+        <h2>¿Tenés un archivo 3D? Lo imprimimos</h2>
+        <dl class="services">
+          <div>
+            <dt>Piezas funcionales</dt>
+            <dd>Soportes, organizadores, adaptadores, carcasas y accesorios.</dd>
+          </div>
+          <div>
+            <dt>Repuestos</dt>
+            <dd>Reemplazos, cuando ya contás con el modelo correcto.</dd>
+          </div>
+          <div>
+            <dt>Prototipos</dt>
+            <dd>Modelos para probar medidas, presentar ideas o validar diseños.</dd>
+          </div>
+        </dl>
+        <div class="process" id="proceso">
+          <h2>Cómo trabajamos</h2>
+          <ol>
+            <li><h3>Nos escribís</h3><p>Mandás un STL, OBJ o 3MF, o elegís un producto.</p></li>
+            <li><h3>Revisamos la pieza</h3><p>Chequeamos formato, escala, material y detalles.</p></li>
+            <li><h3>Cotizamos</h3><p>Te pasamos precio, plazo estimado y condiciones antes de imprimir.</p></li>
+            <li><h3>Imprimimos y entregamos</h3><p>Retirás en Belvedere o te lo enviamos por DAC.</p></li>
+          </ol>
         </div>
       </section>
 
-      <section class="section ready-section" id="figuras">
-        <div class="section-kicker">Figuras listas</div>
-        <div class="section-heading">
-          <h2>También hay piezas ya impresas para consultar.</h2>
-          <p>
-            Algunas figuras en PLA pueden estar disponibles en stock o servir
-            como referencia para encargos similares. Color, medida y precio se
-            confirman por mensaje.
-          </p>
-        </div>
-        <div class="catalog-tools" aria-label="Filtrar catálogo">
-          <button class="catalog-filter is-active" type="button" data-filter="all" aria-pressed="true">Todo</button>
-          <button class="catalog-filter" type="button" data-filter="gaming" aria-pressed="false">Gaming</button>
-          <button class="catalog-filter" type="button" data-filter="escritorio" aria-pressed="false">Escritorio</button>
-          <button class="catalog-filter" type="button" data-filter="mate" aria-pressed="false">Mate</button>
-          <button class="catalog-filter" type="button" data-filter="figuras" aria-pressed="false">Figuras</button>
-        </div>
-        <div class="ready-grid">
-          <article class="ready-card" data-category="figuras">
-            <img
-              src="assets/webp/busto-decorativo-claro.webp"
-              alt="Busto decorativo impreso en PLA claro"
-              loading="lazy"
-            />
-            <div>
-              <span>Busto en PLA claro</span>
-              <h3>Bustos decorativos</h3>
-              <p>
-                Figuras con detalle para escritorio, estante o colección.
-              </p>
-              <p class="product-price">Precio a consultar</p>
-              <a
-                class="ready-link"
-                href="#cotizar"
-                data-quote-product="Busto decorativo"
-              >
-                Consultar
-              </a>
-            </div>
-          </article>
-          <article class="ready-card ready-card-secamate" data-category="mate">
-            <img
-              src="assets/webp/secamate-capka3d-v1.webp"
-              alt="Secamate impreso en PLA para apoyar y secar un mate"
-              loading="lazy"
-            />
-            <div>
-              <span>Nuevo · PLA</span>
-              <h3>Secamate</h3>
-              <p>
-                Base diseñada para apoyar el mate, mantener la bombilla en su
-                lugar y favorecer el secado. Color a elección.
-              </p>
-              <p class="product-price">Precio a consultar</p>
-              <a
-                class="ready-link"
-                href="#cotizar"
-                data-quote-product="Secamate"
-              >
-                Consultar disponibilidad
-              </a>
-            </div>
-          </article>
-          <article class="ready-card" data-category="gaming">
-            <img
-              src="assets/webp/soporte-joystick-playstation-capka3d-v2.webp"
-              alt="Soporte geométrico para joystick de PlayStation 4 o 5 impreso en PLA"
-              loading="lazy"
-            />
-            <div>
-              <span>PlayStation 4 / 5 · PLA</span>
-              <h3>Soporte para joystick PlayStation</h3>
-              <p>
-                Soporte geométrico de escritorio para joystick de PlayStation
-                4 o 5. Consultá por color y disponibilidad.
-              </p>
-              <p class="product-price">Precio a consultar</p>
-              <a
-                class="ready-link"
-                href="#cotizar"
-                data-quote-product="Soporte geométrico para joystick PlayStation"
-              >
-                Consultar disponibilidad
-              </a>
-            </div>
-          </article>
-          <article class="ready-card" data-category="gaming">
-            <img
-              src="assets/webp/soporte-joystick-playstation-clasico-capka3d-v1.webp"
-              alt="Soporte clásico para joystick de PlayStation 4 o 5 impreso en PLA"
-              loading="lazy"
-            />
-            <div>
-              <span>PlayStation 4 / 5 · PLA</span>
-              <h3>Soporte PlayStation clásico</h3>
-              <p>
-                Variante con respaldo curvo para joystick de PlayStation 4 o
-                5. Elegí el color que combine con tu setup.
-              </p>
-              <p class="product-price">Precio a consultar</p>
-              <a
-                class="ready-link"
-                href="#cotizar"
-                data-quote-product="Soporte clásico para joystick PlayStation"
-              >
-                Consultar disponibilidad
-              </a>
-            </div>
-          </article>
-          <article class="ready-card" data-category="escritorio">
-            <img
-              src="assets/webp/soporte-celular-plegable-capka3d-v3.webp"
-              alt="Soporte plegable para celular impreso en PLA"
-              loading="lazy"
-            />
-            <div>
-              <span>Escritorio · PLA</span>
-              <h3>Soporte plegable para celular</h3>
-              <p>
-                Base plegable de escritorio con panel ancho y repisa frontal
-                continua para sostener el celular cómodamente. Personalizable en color.
-              </p>
-              <p class="product-price">Precio a consultar</p>
-              <a
-                class="ready-link"
-                href="#cotizar"
-                data-quote-product="Soporte plegable para celular"
-              >
-                Consultar disponibilidad
-              </a>
-            </div>
-          </article>
-          <article class="ready-card" data-category="figuras">
-            <img
-              src="assets/webp/busto-decorativo-verde.webp"
-              alt="Busto decorativo impreso en PLA verde"
-              loading="lazy"
-            />
-            <div>
-              <span>PLA verde</span>
-              <h3>Figuras de personajes</h3>
-              <p>
-                Piezas impresas en color, sujetas a disponibilidad.
-              </p>
-              <p class="product-price">Precio a consultar</p>
-              <a
-                class="ready-link"
-                href="#cotizar"
-                data-quote-product="Figura de personaje"
-              >
-                Consultar
-              </a>
-            </div>
-          </article>
-          <article class="ready-card" data-category="figuras">
-            <img
-              src="assets/webp/figura-azul-pla.webp"
-              alt="Figura decorativa azul impresa en PLA"
-              loading="lazy"
-            />
-            <div>
-              <span>Figura azul</span>
-              <h3>Piezas pequeñas</h3>
-              <p>
-                Objetos decorativos chicos, ideales para regalos simples.
-              </p>
-              <p class="product-price">Precio a consultar</p>
-              <a
-                class="ready-link"
-                href="#cotizar"
-                data-quote-product="Figura decorativa chica"
-              >
-                Consultar
-              </a>
-            </div>
-          </article>
-          <article class="ready-card ready-card-featured" data-category="figuras">
-            <img
-              src="assets/webp/busto-azul-pla.webp"
-              alt="Busto decorativo azul impreso en PLA"
-              loading="lazy"
-            />
-            <div>
-              <span>Stock variable</span>
-              <h3>Consultá modelos disponibles</h3>
-              <p>
-                Si viste una figura en Instagram o tenés una idea parecida,
-                se puede revisar color, tamaño y precio.
-              </p>
-              <a
-                class="ready-link"
-                href="#cotizar"
-                data-quote-product="Otros modelos disponibles"
-              >
-                Ver disponibilidad
-              </a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section trust-section" id="confianza">
-        <div class="section-kicker">Conocé el servicio</div>
-        <div class="section-heading">
-          <h2>Una impresión bien resuelta empieza antes de encender la máquina.</h2>
-          <p>
-            Revisamos el uso, material, color y cantidad antes de confirmar el trabajo. Así sabés qué esperar antes de imprimir.
-          </p>
-        </div>
-        <div class="trust-grid">
-          <article>
-            <span>01</span>
-            <h3>Cotización clara</h3>
-            <p>El precio se define según pieza, tamaño, material, cantidad y terminación.</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Confirmación previa</h3>
-            <p>Plazo estimado y condiciones se confirman antes de comenzar a imprimir.</p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Entrega coordinada</h3>
-            <p>Retiro en Belvedere y envíos a evaluar según la zona.</p>
-          </article>
-        </div>
-        <a class="portfolio-link" href="https://www.instagram.com/capka3d/" target="_blank" rel="noopener noreferrer">Ver trabajos reales en Instagram</a>
-      </section>
-
-      <section class="section materials-section" id="materiales">
+      <section class="section quote-section split" id="cotizar">
         <div>
-          <div class="section-kicker">Materiales</div>
-          <h2>PLA primero. Otros materiales se cotizan caso a caso.</h2>
-        </div>
-        <div class="material-panel">
-          <article>
-            <span class="material-dot pla"></span>
-            <div>
-              <h3>PLA</h3>
-              <p>
-                Es el material habitual de CAPKA3D. Funciona muy bien para
-                piezas decorativas, prototipos, maquetas y usos generales.
-              </p>
-            </div>
-          </article>
-          <article>
-            <span class="material-dot custom"></span>
-            <div>
-              <h3>Material especial</h3>
-              <p>
-                Si necesitás otro material, evaluamos disponibilidad,
-                aplicación de la pieza y diferencia de precio antes de avanzar.
-              </p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section process-section" id="proceso">
-        <div class="section-kicker">Proceso</div>
-        <h2>Del archivo a la pieza en cuatro pasos.</h2>
-        <ol class="process-grid">
-          <li>
-            <span>01</span>
-            <h3>Mandás el archivo</h3>
-            <p>Enviás el STL, OBJ o 3MF y contás medidas, cantidad y uso.</p>
-          </li>
-          <li>
-            <span>02</span>
-            <h3>Revisamos viabilidad</h3>
-            <p>Chequeamos formato, escala, material y detalles básicos.</p>
-          </li>
-          <li>
-            <span>03</span>
-            <h3>Cotizamos</h3>
-            <p>Te pasamos precio, plazo estimado y condiciones antes de imprimir.</p>
-          </li>
-          <li>
-            <span>04</span>
-            <h3>Imprimimos</h3>
-            <p>Fabricamos la pieza y coordinamos retiro en Belvedere o envío.</p>
-          </li>
-        </ol>
-      </section>
-
-      <section class="section quote-section" id="cotizar">
-        <div class="quote-copy">
-          <div class="section-kicker">Cotización</div>
-          <h2>Contanos qué querés imprimir.</h2>
+          <h2>Contanos qué querés imprimir</h2>
           <p>
             Completá los datos y se prepara un mensaje para WhatsApp. Si es un
             encargo propio, después adjuntás el archivo 3D en el chat.
           </p>
-          <ul class="quote-list">
-            <li>Respuesta personalizada</li>
-            <li>Sin compromiso</li>
-            <li>Retiro en Belvedere</li>
-            <li>Archivo adjunto por WhatsApp</li>
-          </ul>
-          <a
-            class="instagram-link"
-            href="https://www.instagram.com/capka3d/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Ver trabajos en Instagram
-          </a>
+          <p>Cotizar es sin compromiso.</p>
         </div>
 
         <form class="quote-form">
@@ -435,17 +272,31 @@
             ¿Qué querés consultar?
             <select name="producto">
               <option value="" selected>Un encargo con mi archivo 3D</option>
-              <option>Busto decorativo</option>
               <option>Secamate</option>
-              <option>Soporte geométrico para joystick PlayStation</option>
-              <option>Soporte clásico para joystick PlayStation</option>
               <option>Soporte plegable para celular</option>
+              <option>Soporte clásico para joystick PlayStation</option>
+              <option>Soporte geométrico para joystick PlayStation</option>
+              <option>Busto decorativo</option>
               <option>Figura de personaje</option>
               <option>Figura decorativa chica</option>
               <option>Otros modelos disponibles</option>
             </select>
           </label>
           <div class="form-row">
+            <label>
+              Color
+              <select name="color">
+                <option selected>A definir</option>
+                <option>Blanco</option>
+                <option>Marrón</option>
+                <option>Cian profundo</option>
+                <option>Mármol</option>
+              </select>
+            </label>
+            <label>
+              Cantidad
+              <input type="number" name="cantidad" min="1" value="1" required />
+            </label>
             <label>
               Material
               <select name="material">
@@ -454,22 +305,18 @@
                 <option>Otro material a evaluar</option>
               </select>
             </label>
-            <label>
-              Cantidad
-              <input type="number" name="cantidad" min="1" value="1" required />
-            </label>
           </div>
           <label>
             Detalles
             <textarea
               name="detalles"
               rows="5"
-              placeholder="Medidas aproximadas, uso, color, resistencia necesaria o cualquier dato útil."
+              placeholder="Medidas aproximadas, uso, resistencia necesaria o cualquier dato útil."
               required
             ></textarea>
           </label>
           <button class="button button-primary form-button" type="submit" disabled>
-            Preparar mensaje <span aria-hidden="true">→</span>
+            Preparar mensaje
           </button>
           <p class="form-note">
             Si tenés un archivo 3D, no se carga acá: lo adjuntás directamente en WhatsApp.
@@ -483,11 +330,8 @@
         </form>
       </section>
 
-      <section class="section faq-section" id="preguntas">
-        <div>
-          <div class="section-kicker">Preguntas</div>
-          <h2>Antes de imprimir</h2>
-        </div>
+      <section class="section split" id="preguntas">
+        <h2>Preguntas frecuentes</h2>
         <div class="faq-list">
           <details open>
             <summary>¿CAPKA3D hace modelos 3D?</summary>
@@ -503,16 +347,27 @@
           <details>
             <summary>¿Cómo se calcula el precio?</summary>
             <p>
-              Depende del tamaño, material, tiempo de impresión, cantidad y
-              terminación. Los precios se confirman por WhatsApp antes de
-              imprimir.
+              Los precios "desde" del catálogo son orientativos. El final depende
+              del tamaño, material, tiempo de impresión, cantidad y terminación, y
+              te lo confirmamos por WhatsApp antes de imprimir.
             </p>
           </details>
           <details>
-            <summary>¿Dónde se retira?</summary>
+            <summary>¿Cuánto demora?</summary>
             <p>
-              El retiro se coordina en Belvedere. Si necesitás envío, se evalúa
-              según la zona.
+              Lo habitual es de 3 a 5 días. Puede variar según el tamaño y la
+              cantidad, y te confirmamos el plazo antes de imprimir.
+            </p>
+          </details>
+          <details>
+            <summary>¿Cómo se paga?</summary>
+            <p>Por transferencia o en efectivo.</p>
+          </details>
+          <details>
+            <summary>¿Hacen envíos?</summary>
+            <p>
+              Coordinamos el retiro en Belvedere. También enviamos por DAC, con el
+              costo a cargo del cliente.
             </p>
           </details>
           <details>
@@ -525,54 +380,26 @@
           <details>
             <summary>¿Dónde puedo ver más trabajos?</summary>
             <p>
-              Podés ver novedades y figuras disponibles en Instagram:
-              <a
-                class="inline-link"
-                href="https://www.instagram.com/capka3d/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                @capka3d
-              </a>.
+              En Instagram:
+              <a class="inline-link" href="https://www.instagram.com/capka3d/" target="_blank" rel="noopener noreferrer">@capka3d</a>
             </p>
           </details>
         </div>
       </section>
     </main>
 
-    <div class="quick-actions" aria-label="Accesos rápidos">
-      <a
-        class="quick-action quick-action-whatsapp"
-        href="https://wa.me/59892467494?text=Hola%2C%20quiero%20consultar%20por%20una%20impresi%C3%B3n%203D%20con%20CAPKA3D."
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        WhatsApp
-      </a>
-    </div>
+    <a class="button whatsapp" href="https://wa.me/59892467494?text=Hola%2C%20quiero%20consultar%20por%20una%20impresi%C3%B3n%203D%20con%20CAPKA3D." target="_blank" rel="noopener noreferrer">WhatsApp</a>
 
     <footer class="site-footer">
-      <a class="brand footer-brand" href="#inicio" aria-label="CAPKA3D, inicio">
-        <img
-          class="brand-mark"
-          src="assets/logo-mark-premium.svg"
-          alt=""
-          aria-hidden="true"
-        />
-        <span class="brand-word">CAPKA<span>3D</span></span>
+      <a class="brand" href="#inicio" aria-label="CAPKA3D, inicio">
+        <svg viewBox="28 26 168 128" width="40" height="30" aria-hidden="true">
+          <path d="M110 39a56 56 0 1 0 0 102" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="24" />
+          <path d="M144 45h18v33l23-33h8l-27 46 27 44h-9l-22-33v33h-18z" fill="#d9683f" />
+        </svg>
+        <span>CAPKA3D</span>
       </a>
-      <p>Impresión 3D por encargo en PLA. Retiro en Belvedere.</p>
-      <div class="footer-actions">
-        <a class="footer-link" href="#cotizar">Pedir presupuesto</a>
-        <a
-          class="footer-link"
-          href="https://www.instagram.com/capka3d/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Instagram
-        </a>
-      </div>
+      <p>Impresión 3D por encargo en PLA. Retiro en Belvedere, Montevideo.</p>
+      <a class="text-link" href="https://www.instagram.com/capka3d/" target="_blank" rel="noopener noreferrer">Instagram</a>
     </footer>
   </body>
 </html>

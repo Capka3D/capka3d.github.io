@@ -5,7 +5,7 @@ const quoteProduct = document.querySelector("[name='producto']");
 const quoteMaterial = document.querySelector("[name='material']");
 const quoteDetails = document.querySelector("[name='detalles']");
 const catalogFilters = document.querySelectorAll(".catalog-filter");
-const catalogItems = document.querySelectorAll(".ready-card[data-category]");
+const catalogItems = document.querySelectorAll(".product[data-category]");
 
 const WHATSAPP_NUMBER = "59892467494";
 
@@ -73,6 +73,7 @@ quoteForm?.addEventListener("submit", (event) => {
       : "Hola, quiero cotizar una impresión 3D con CAPKA3D.",
     `Nombre: ${data.get("nombre")}`,
     !product && `Material: ${data.get("material")}`,
+    `Color: ${data.get("color")}`,
     `Cantidad: ${data.get("cantidad")}`,
     details && `Detalles: ${details}`,
     !product && "Tengo el archivo listo para adjuntar.",
