@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CAPKA3D | Impresión 3D por encargo</title>
+    <title>Impresión 3D en Montevideo por encargo | CAPKA3D</title>
     <meta
       name="description"
-      content="CAPKA3D ofrece impresión 3D por encargo en PLA. Enviá tu archivo 3D listo para imprimir y recibí una cotización personalizada."
+      content="Impresión 3D por encargo en Montevideo: piezas, prototipos, secamates y soportes en PLA. Retiro en Belvedere. Pedí tu cotización por WhatsApp."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://capka3d.github.io/" />
-    <meta property="og:title" content="CAPKA3D | Impresión 3D por encargo" />
-    <meta property="og:description" content="Piezas, prototipos y objetos impresos en 3D. Consultá por color, medida y cotización." />
+    <meta property="og:title" content="Impresión 3D en Montevideo por encargo | CAPKA3D" />
+    <meta property="og:description" content="Piezas, prototipos, secamates y soportes impresos en PLA. Retiro en Belvedere y cotización por WhatsApp." />
     <meta property="og:image" content="https://capka3d.github.io/assets/webp/hero-capka3d-premium-v2.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://capka3d.github.io/" />
@@ -145,7 +145,7 @@
               <a
                 class="ready-link"
                 href="#cotizar"
-                data-quote-detail="Quiero consultar por una figura tipo busto decorativo en PLA claro."
+                data-quote-product="Busto decorativo"
               >
                 Consultar
               </a>
@@ -168,7 +168,7 @@
               <a
                 class="ready-link"
                 href="#cotizar"
-                data-quote-detail="Quiero consultar por un secamate impreso en PLA."
+                data-quote-product="Secamate"
               >
                 Consultar disponibilidad
               </a>
@@ -191,7 +191,7 @@
               <a
                 class="ready-link"
                 href="#cotizar"
-                data-quote-detail="Quiero consultar por un soporte para joystick de PlayStation 4 o 5 impreso en PLA."
+                data-quote-product="Soporte geométrico para joystick PlayStation"
               >
                 Consultar disponibilidad
               </a>
@@ -214,7 +214,7 @@
               <a
                 class="ready-link"
                 href="#cotizar"
-                data-quote-detail="Quiero consultar por el soporte clásico para joystick de PlayStation 4 o 5 impreso en PLA."
+                data-quote-product="Soporte clásico para joystick PlayStation"
               >
                 Consultar disponibilidad
               </a>
@@ -237,7 +237,7 @@
               <a
                 class="ready-link"
                 href="#cotizar"
-                data-quote-detail="Quiero consultar por un soporte plegable para celular impreso en PLA."
+                data-quote-product="Soporte plegable para celular"
               >
                 Consultar disponibilidad
               </a>
@@ -259,7 +259,7 @@
               <a
                 class="ready-link"
                 href="#cotizar"
-                data-quote-detail="Quiero consultar disponibilidad de una figura de personaje impresa en PLA."
+                data-quote-product="Figura de personaje"
               >
                 Consultar
               </a>
@@ -281,7 +281,7 @@
               <a
                 class="ready-link"
                 href="#cotizar"
-                data-quote-detail="Quiero consultar por una figura decorativa chica impresa en PLA."
+                data-quote-product="Figura decorativa chica"
               >
                 Consultar
               </a>
@@ -303,7 +303,7 @@
               <a
                 class="ready-link"
                 href="#cotizar"
-                data-quote-detail="Quiero consultar qué figuras impresas tienen disponibles y precios."
+                data-quote-product="Otros modelos disponibles"
               >
                 Ver disponibilidad
               </a>
@@ -401,8 +401,8 @@
           <div class="section-kicker">Cotización</div>
           <h2>Contanos qué querés imprimir.</h2>
           <p>
-            Completá los datos y se prepara un mensaje para WhatsApp. Después
-            adjuntás el archivo 3D en el chat.
+            Completá los datos y se prepara un mensaje para WhatsApp. Si es un
+            encargo propio, después adjuntás el archivo 3D en el chat.
           </p>
           <ul class="quote-list">
             <li>Respuesta personalizada</li>
@@ -431,6 +431,20 @@
               required
             />
           </label>
+          <label>
+            ¿Qué querés consultar?
+            <select name="producto">
+              <option value="" selected>Un encargo con mi archivo 3D</option>
+              <option>Busto decorativo</option>
+              <option>Secamate</option>
+              <option>Soporte geométrico para joystick PlayStation</option>
+              <option>Soporte clásico para joystick PlayStation</option>
+              <option>Soporte plegable para celular</option>
+              <option>Figura de personaje</option>
+              <option>Figura decorativa chica</option>
+              <option>Otros modelos disponibles</option>
+            </select>
+          </label>
           <div class="form-row">
             <label>
               Material
@@ -446,7 +460,7 @@
             </label>
           </div>
           <label>
-            Detalles de la pieza
+            Detalles
             <textarea
               name="detalles"
               rows="5"
@@ -454,12 +468,18 @@
               required
             ></textarea>
           </label>
-          <button class="button button-primary form-button" type="submit">
+          <button class="button button-primary form-button" type="submit" disabled>
             Preparar mensaje <span aria-hidden="true">→</span>
           </button>
           <p class="form-note">
-            El archivo 3D no se carga acá: lo adjuntás directamente en WhatsApp.
+            Si tenés un archivo 3D, no se carga acá: lo adjuntás directamente en WhatsApp.
           </p>
+          <noscript>
+            <p class="form-note">
+              Este formulario necesita JavaScript.
+              <a class="inline-link" href="https://wa.me/59892467494">Escribinos por WhatsApp</a>.
+            </p>
+          </noscript>
         </form>
       </section>
 
@@ -521,7 +541,6 @@
     </main>
 
     <div class="quick-actions" aria-label="Accesos rápidos">
-      <a class="quick-action quick-action-top" href="#inicio">Volver arriba</a>
       <a
         class="quick-action quick-action-whatsapp"
         href="https://wa.me/59892467494?text=Hola%2C%20quiero%20consultar%20por%20una%20impresi%C3%B3n%203D%20con%20CAPKA3D."

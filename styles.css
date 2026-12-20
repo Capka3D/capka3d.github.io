@@ -59,6 +59,7 @@ textarea {
   height: 96px;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
+  column-gap: 24px;
   align-items: center;
   padding: 0 clamp(24px, 5vw, 78px);
   color: #fff;
@@ -87,14 +88,14 @@ textarea {
 }
 .site-nav {
   display: flex;
-  gap: clamp(20px, 3vw, 46px);
+  gap: clamp(14px, 3.6vw - 18px, 46px);
   align-items: center;
 }
 .site-nav a,
 .header-cta {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 750;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 .site-nav a {
@@ -163,7 +164,7 @@ textarea {
 .section-kicker {
   margin: 0 0 22px;
   color: var(--gold);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 750;
   letter-spacing: 0.27em;
   text-transform: uppercase;
@@ -198,7 +199,7 @@ textarea {
   min-height: 54px;
   padding: 0 24px;
   border: 1px solid transparent;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -228,7 +229,7 @@ textarea {
 .hero-meta {
   position: absolute;
   z-index: 2;
-  right: clamp(24px, 5vw, 78px);
+  right: 190px;
   bottom: 42px;
   display: flex;
   align-items: center;
@@ -242,7 +243,7 @@ textarea {
 }
 .hero-meta p {
   margin: 0;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   line-height: 1.55;
   letter-spacing: 0.13em;
   text-transform: uppercase;
@@ -257,7 +258,7 @@ textarea {
   z-index: 2;
   bottom: 42px;
   left: clamp(24px, 5vw, 78px);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -274,7 +275,7 @@ textarea {
   padding: clamp(78px, 10vw, 142px) clamp(24px, 8vw, 152px);
 }
 .section-kicker {
-  color: #887653;
+  color: #695a3b;
 }
 .section-heading {
   display: grid;
@@ -325,8 +326,8 @@ textarea {
 .process-grid span {
   display: block;
   margin-bottom: 72px;
-  color: #9b8259;
-  font-size: 0.72rem;
+  color: #55482e;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.15em;
 }
@@ -339,7 +340,7 @@ textarea {
 }
 .service-card p {
   margin: 0;
-  color: #68645d;
+  color: #4c4943;
   line-height: 1.65;
 }
 .ready-section {
@@ -365,7 +366,7 @@ textarea {
   color: #d9d5cd;
   background: transparent;
   cursor: pointer;
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -409,7 +410,7 @@ textarea {
   display: block;
   margin-bottom: 12px;
   color: var(--gold);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 750;
   letter-spacing: 0.17em;
   text-transform: uppercase;
@@ -430,14 +431,14 @@ textarea {
   margin-top: 16px !important;
   margin-bottom: 24px !important;
   color: var(--gold) !important;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 .ready-link {
   color: #eee7d9;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 750;
   letter-spacing: 0.13em;
   text-transform: uppercase;
@@ -446,6 +447,12 @@ textarea {
 }
 .ready-card-featured {
   background: #ae9970;
+}
+.ready-card-featured:hover {
+  background: #bda981;
+}
+.ready-card-featured h3 {
+  color: #171614;
 }
 .ready-card-featured span,
 .ready-card-featured p {
@@ -476,8 +483,8 @@ textarea {
 .trust-grid span {
   display: block;
   margin-bottom: 52px;
-  color: #9b8259;
-  font-size: 0.72rem;
+  color: #55482e;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.14em;
 }
@@ -489,7 +496,7 @@ textarea {
 }
 .trust-grid p {
   margin: 0;
-  color: #68645d;
+  color: #4c4943;
   line-height: 1.65;
 }
 .portfolio-link {
@@ -498,7 +505,7 @@ textarea {
   padding-bottom: 5px;
   border-bottom: 1px solid #7b684a;
   color: #282622;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -600,13 +607,14 @@ textarea {
   padding-bottom: 5px;
   border-bottom: 1px solid var(--gold);
   color: #f7f4ed;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 750;
   letter-spacing: 0.13em;
   text-transform: uppercase;
 }
 .quote-form {
   display: grid;
+  min-width: 0;
   gap: 17px;
   padding: 36px;
   background: #f1efe9;
@@ -614,12 +622,16 @@ textarea {
 }
 .quote-form label {
   display: grid;
+  min-width: 0;
   gap: 8px;
   color: #69655e;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 750;
   letter-spacing: 0.11em;
   text-transform: uppercase;
+}
+.quote-form label[hidden] {
+  display: none;
 }
 .form-row {
   display: grid;
@@ -635,12 +647,17 @@ textarea {
   padding: 13px 0;
   background: transparent;
   color: var(--ink);
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
   outline: none;
 }
 .quote-form input:focus,
 .quote-form select:focus,
 .quote-form textarea:focus {
-  border-color: #8f7958;
+  border-color: #695a3b;
+  box-shadow: 0 1px 0 #695a3b;
 }
 .quote-form textarea {
   resize: vertical;
@@ -651,7 +668,7 @@ textarea {
 }
 .form-note {
   margin: 0;
-  color: #77736d;
+  color: #65615b;
   font-size: 0.8rem;
   line-height: 1.5;
 }
@@ -689,7 +706,7 @@ textarea {
   grid-template-columns: auto 1fr auto;
   gap: 25px;
   align-items: center;
-  padding: 30px clamp(24px, 8vw, 152px);
+  padding: 30px clamp(24px, 8vw, 152px) 100px;
   background: #111110;
   color: #eeeae2;
 }
@@ -702,7 +719,7 @@ textarea {
   gap: 18px;
 }
 .footer-link {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 750;
   letter-spacing: 0.13em;
   text-transform: uppercase;
@@ -728,7 +745,7 @@ textarea {
   min-height: 46px;
   padding: 0 17px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.26);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -738,17 +755,6 @@ textarea {
 .quick-action:hover,
 .quick-action:focus-visible {
   transform: translateY(-3px);
-}
-
-.quick-action-top {
-  color: #f5f3ed;
-  border: 1px solid rgba(245, 243, 237, 0.55);
-  background: rgba(23, 23, 22, 0.94);
-}
-
-.quick-action-top:hover,
-.quick-action-top:focus-visible {
-  background: #30302d;
 }
 
 .quick-action-whatsapp {
@@ -813,6 +819,9 @@ textarea {
   .hero-copy {
     width: min(610px, 78vw);
   }
+  .hero-meta {
+    display: none;
+  }
   .section-heading,
   .materials-section,
   .quote-section,
@@ -865,10 +874,13 @@ textarea {
   .hero-copy {
     left: 18px;
     width: calc(100% - 36px);
-    transform: translateY(-31%);
+    transform: translateY(-50%);
   }
   .hero h1 {
-    font-size: 3.55rem;
+    font-size: min(3.55rem, 14.5vw);
+  }
+  .eyebrow {
+    letter-spacing: 0.14em;
   }
   .hero-copy > p:not(.eyebrow) {
     font-size: 0.93rem;
@@ -880,14 +892,6 @@ textarea {
   }
   .button {
     width: 100%;
-  }
-  .hero-meta {
-    right: 18px;
-    bottom: 26px;
-    gap: 10px;
-  }
-  .hero-meta p:last-child {
-    display: none;
   }
   .hero-scroll {
     display: none;
@@ -926,7 +930,7 @@ textarea {
     padding: 25px;
   }
   .site-footer {
-    padding: 28px 18px;
+    padding: 28px 18px 90px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
